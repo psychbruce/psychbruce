@@ -2,7 +2,7 @@
 
 📬 **baohws@foxmail.com**
 
-📋 **[psychbruce.github.io](https://psychbruce.github.io)**
+📋 **[baohws.com](http://baohws.com)**
 
 [![](https://komarev.com/ghpvc/?username=psychbruce&label=Profile_views&color=red&style=for-the-badge)](https://github.com/psychbruce)
 
