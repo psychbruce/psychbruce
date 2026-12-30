@@ -59,4 +59,4 @@
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=psychbruce&theme=tokyonight)](https://github.com/psychbruce)
 -->
 
-[![Star History Chart](https://api.star-history.com/svg?repos=psychbruce/bruceR,psychbruce/ChineseNames,psychbruce/drawMap,psychbruce/NgramTools,psychbruce/PsychWordVec,psychbruce/FMAT,psychbruce/DPI,psychbruce/RCourse,psychbruce/jspsych,psychbruce/stats&type=Date)](https://api.star-history.com/svg?repos=psychbruce/bruceR,psychbruce/ChineseNames,psychbruce/drawMap,psychbruce/NgramTools,psychbruce/PsychWordVec,psychbruce/FMAT,psychbruce/DPI,psychbruce/RCourse,psychbruce/jspsych,psychbruce/stats&type=Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=psychbruce/bruceR,psychbruce/ChineseNames,psychbruce/jspsych,psychbruce/PsychWordVec,psychbruce/FMAT,psychbruce/RCourse&type=Date)](https://api.star-history.com/svg?repos=psychbruce/bruceR,psychbruce/ChineseNames,psychbruce/jspsych,psychbruce/PsychWordVec,psychbruce/FMAT,psychbruce/RCourse&type=Date)
